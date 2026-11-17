@@ -422,6 +422,8 @@ class Renderer {
           }
           model.edges.push(edges_bottom);
           model.edges.push(edges_top);
+          console.log(model.vertices);
+          console.log(model.edges);
           
         }
         else if (model.type === "sphere") {
