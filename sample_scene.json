@@ -3,12 +3,12 @@
     "prp": [0, 0, 10],
     "srp": [0, 0, 0],
     "vup": [0, 1, 0],
-    "clip": [-4, 20, -1, 17, 5, 75]
+    "clip": [-12, 12, -8, 8, 5, 75]
   },
   "models": [
     {
       "type": "sphere",
-      "center": [0, 0, -10],
+      "center": [10, 10, -10],
       "radius": 4,
       "slices": 12,
       "stacks": 8,
@@ -27,6 +27,13 @@
         "axis": "y",
         "rps": 0.5
       }
+    }, 
+    {
+      "type": "cone",
+      "center": [-5, -5, -20],
+      "radius": 10,
+      "height": 40, 
+      "sides": 8
     }
   ]
 }
